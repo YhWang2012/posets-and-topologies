@@ -20,4 +20,4 @@ lake build
 lake env lean Audit.lean
 ```
 
-作者为 [Yinghe Wang](https://github.com/Wyh-OIer)，在 GPT-6.3 Astra 的协作下完成。
+作者为 [Yinghe Wang](https://github.com/YhWang2012)，在 GPT-6.3 Astra 的协作下完成。
