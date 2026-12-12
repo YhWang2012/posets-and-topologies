@@ -9,7 +9,7 @@ R(i,j) \land \bigl(\forall a,b,\quad (R(a,j) \land R(i,b)) \Rightarrow R(a,b)\bi
 判断时所有邻接关系均取自原图。记筛选后的邻接矩阵为 $M_R$。为配合 Mathlib 对永久积的下标约定，代码中左点对应列，右点对应行。
 
 ```math
-n! \cdot T(n) = \sum_{R \in \lbrace 0,1\rbrace^{n \times n}} \operatorname{per}(M_R)
+n! \cdot T(n) = \sum_{R \in \lbrace 0,1\rbrace^{n \times n}} \mathrm{per}(M_R)
 ```
 
 ## 为什么要除以阶乘
