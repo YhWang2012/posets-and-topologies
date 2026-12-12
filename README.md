@@ -1,16 +1,18 @@
 # 有限拓扑计数 T(n)
 
-研究固定标号集合 $\{0,\ldots,n-1\}$ 上的拓扑数量。每个主题是一个可独立构建的 Lean 项目。
+$T(n)$ 表示固定标号集合 $\lbrace 0,\ldots,n-1\rbrace$ 上的拓扑数量。每个主题是一个可独立构建的 Lean 项目。
 
 ## [二分图完美匹配计数的归约证明](./reduction_bipartite-perfect-matching/)
 
-对每个 $n\times n$ 的 0-1 矩阵 $R$，只保留两端邻域之间的交叉边全部存在的边，得到矩阵 $M_R$。对所有输入矩阵的完美匹配数求和，有
+把每个 $n\times n$ 的 0-1 矩阵 $R$ 看作二分图。若一条边两端的邻域之间存在所有交叉边，就保留这条边。记筛选后的邻接矩阵为 $M_R$。将所有筛选后的图的完美匹配数相加，得到
 
-$$
-\sum_R \operatorname{per}(M_R) = n!\,T(n).
-$$
+```math
+\sum_{R \in \lbrace 0,1\rbrace^{n \times n}} \operatorname{per}(M_R) = n! \cdot T(n)
+```
 
-[主定理 TN.topology_count](./reduction_bipartite-perfect-matching/Reduction.lean) 适用于所有自然数，包含空集。公式中有 $2^{n^2}$ 个求和项，单张图的完美匹配算法只能计算其中一项。
+主定理 [`TN.topology_count`](./reduction_bipartite-perfect-matching/Reduction.lean) 对所有自然数 $n$ 成立，包括 $n=0$。公式中有 $2^{n^2}$ 个求和项，单张图的完美匹配算法只能计算其中一项。
+
+## 在仓库根目录运行核验
 
 ```sh
 cd reduction_bipartite-perfect-matching
