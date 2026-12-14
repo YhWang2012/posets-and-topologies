@@ -1,0 +1,119 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+✔ [2/60] Built T22.Result (271ms)
+✔ [4/60] Built T22.Common (345ms)
+✔ [6/60] Built T22.Result:c.o (107ms)
+✔ [7/60] Built T22.Matrix (492ms)
+✔ [9/60] Built T22.Corner13 (429ms)
+✔ [11/60] Built T22.FourCap (416ms)
+✔ [13/60] Built T22.Core7 (444ms)
+✔ [15/60] Built T22.Common:c.o (452ms)
+✔ [16/60] Built T22.Arm13 (487ms)
+✔ [18/60] Built T22.Twins (616ms)
+✔ [20/60] Built T22.Core6 (570ms)
+✔ [22/60] Built T22.TenSum (639ms)
+✔ [24/60] Built T22.Direct (650ms)
+✔ [26/60] Built T22.Corner13:c.o (236ms)
+✔ [27/60] Built T22.FourCap:c.o (256ms)
+✔ [28/60] Built T22.Core7:c.o (301ms)
+✔ [29/60] Built T22.Link (636ms)
+✔ [31/60] Built T22.Layers (768ms)
+✔ [33/60] Built T22.Arm13:c.o (307ms)
+✔ [34/60] Built T22.CheckFlags (1.2s)
+✔ [36/60] Built T22.Certificate (738ms)
+✔ [38/60] Built T22.Matrix:c.o (756ms)
+✔ [39/60] Built T22.Core6:c.o (368ms)
+✔ [40/60] Built T22.Marks (454ms)
+✔ [42/60] Built T22.CheckFlags:c.o (345ms)
+✔ [43/60] Built T22.Twins:c.o (586ms)
+✔ [44/60] Built T22.Direct:c.o (507ms)
+✔ [45/60] Built T22.Profiles (644ms)
+✔ [47/60] Built T22.Link:c.o (479ms)
+✔ [48/60] Built T22.TenSum:c.o (647ms)
+✔ [49/60] Built T22.Certificate:c.o (484ms)
+✔ [50/60] Built T22 (206ms)
+✔ [53/60] Built T22.Layers:c.o (854ms)
+✔ [54/60] Built T22.Marks:c.o (460ms)
+✔ [55/60] Built T22:c.o (62ms)
+✔ [56/60] Built Main (181ms)
+✔ [58/60] Built Main:c.o (36ms)
+✔ [59/60] Built T22.Profiles:c.o (577ms)
+✔ [60/60] Built verify:exe (134ms)
+Build completed successfully (60 jobs).
+'T22.layer_sum' does not depend on any axioms
+'T22.counted_posets' depends on axioms: [propext]
+'T22.stirling_sum' does not depend on any axioms
+'T22.non_t0_count' does not depend on any axioms
+'T22.Flags.fourPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ T22.Flags.fourPoint._native.native_decide.ax_1_1]
+'T22.Flags.fivePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ T22.Flags.fivePoint._native.native_decide.ax_1_1]
+PASS 773 coordinates, 161 named statistics and 4458 direct values linked to the wheel tables
+Exact integer residuals verified on 1546 rows, 773 unknowns. Target has 81 nonzero free terms.
+Independent columns mod 1000000007 = 687. Rational rank = 687, with target = 688, nullity = 86.
+PASS
+PASS identity in 773 variables plus the constant, nonzero weights on 687 existing equations and 82 additional statistics, denominator 1826767176585
+PASS all equations, two evaluations and Stirling sum. T(22) = 74185407413107857526886872764874547923913665447071, P(22) = 71555924581522336649448907874459537213444374743303
+PASS order 20, wheel representatives 8925, all 20 minimum layers, P = 2318349898859360533546006682188851320190219, T = 2444993644239788020763559347254270305422234
+PASS order 21, wheel representatives 11845, all 21 minimum layers, P = 11143399635303347169354066896516456893675924711, T = 11642965089261732001208612355365207830684090459
+PASS order 22, wheel representatives 15497, all 22 minimum layers, P = 71555924581522336649448907874459537213444374743303, T = 74185407413107857526886872764874547923913665447071
+PASS 276 layers through 22, D(22) = 69038743168698986515679684390704918999613513932800, T(22) mod 14079294028800 = 12835602343071
+PASS arm13 m=8 rows=9
+PASS arm13 m=9 rows=9
+PASS arm13 m=10 rows=9
+PASS arm13 m=11 rows=9
+PASS arm13 m=12 rows=9
+PASS pair m=8 rows=34 scale=40040
+PASS pair m=9 rows=34 scale=36036
+PASS pair m=10 rows=34 scale=32760
+PASS pair m=11 rows=34 scale=832431600
+PASS pair m=12 rows=34 scale=21300003648000
+PASS fourcap m=8 rows=20 and two moments
+PASS fourcap m=9 rows=20 and two moments
+PASS fourcap m=10 rows=20 and two moments
+PASS fourcap m=11 rows=20 and two moments
+PASS fourcap m=12 rows=20 and two moments
+PASS core6 m=6 groups=41 rows=12
+PASS core6 m=7 groups=50 rows=16
+PASS core6 m=8 groups=60 rows=20
+PASS core6 m=9 groups=70 rows=25
+PASS core6 m=10 groups=80 rows=30
+PASS core6 m=12 groups=100 rows=42
+PASS core7 m=7 groups=55 rows=16
+PASS core7 m=8 groups=69 rows=20
+PASS core7 m=9 groups=84 rows=25
+PASS core7 m=10 groups=101 rows=30
+PASS core7 m=11 groups=119 rows=36
+PASS ten plus 8, 55 marked equations, 36 counts, 5 restored values, determinant -136553455338085416960000000000
+PASS ten plus 9, 55 marked equations, 36 counts, 5 restored values, determinant -136553455338085416960000000000
+PASS 1944 rows, 5 residues per row, distinct keys, multiplicities, coprimality and CRT range verified.
+PASS four totals 132, distinct orbits 102, residues 1210
+PASS eleven3 totals 624, distinct orbits 511, residues 5760
+PASS ten7 totals 462, distinct orbits 339, residues 4235
+PASS reuse710 totals 252, distinct orbits 188, residues 2240
+PASS eleven4 totals 390, distinct orbits 352, residues 3600
+PASS fiveextra totals 264, distinct orbits 233, residues 2420
+PASS twelve4 totals 728, distinct orbits 597, residues 6760
+PASS nine8 totals 385, distinct orbits 282, residues 3500
+PASS eight9 totals 315, distinct orbits 235, residues 2835
+PASS twelve5 totals 637, distinct orbits 466, residues 5915
+PASS eight10 totals 135, distinct orbits 95, residues 1215
+PASS ten8 totals 198, distinct orbits 137, residues 1815
+PASS eleven6 totals 546, distinct orbits 399, residues 5040
+PASS CRT uniqueness, scaling, orbit coverage and all residues
+PASS prof1244, 175 cells, 7 marked totals, 87 direct counts.
+PASS prof1235, 144 cells, 6 marked totals, 119 direct counts.
+PASS selected profiles, 319 cells, 5 residues per cell, multiplicities, direct orbits, marked sums.
+P(22) = 71555924581522336649448907874459537213444374743303
+T(22) = 74185407413107857526886872764874547923913665447071
+PASS-COMPLETE
+PASS-python-sums
+PASS rejected +1 wheels/W22.tsv at line 1 column 8 uncaught exception: inconsistent known wheel
+PASS rejected +1 certificates/solution.in at line 1 column 1 uncaught exception: answer mismatch
+PASS rejected +1 certificates/target-plan.in at line 1 column 5 uncaught exception: coefficient 773 failed
+PASS rejected +1 residues/marks.in at line 2 column 8 uncaught exception: CRT mismatch on line 1
+PASS-FINAL

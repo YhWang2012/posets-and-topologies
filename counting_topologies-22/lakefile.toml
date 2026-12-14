@@ -1,0 +1,10 @@
+name = "topologyCount22"
+version = "1.0.0"
+defaultTargets = ["T22", "verify"]
+
+[[lean_lib]]
+name = "T22"
+
+[[lean_exe]]
+name = "verify"
+root = "Main"
