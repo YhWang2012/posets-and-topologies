@@ -1,0 +1,46 @@
+name: T22 SHA256SUMS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'counting_topologies-22/**'
+      - 'generate_sha256.py'
+      - '.github/workflows/t22-sha256.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: t22-sha256-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out the current main branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Generate and check the manifest
+        run: |
+          python3 -I -B generate_sha256.py counting_topologies-22 --write
+          python3 -I -B generate_sha256.py counting_topologies-22 --check
+
+      - name: Commit only a changed manifest
+        run: |
+          manifest=counting_topologies-22/SHA256SUMS
+          git add -- "$manifest"
+          if git diff --cached --quiet -- "$manifest"; then
+            echo "SHA256SUMS is already up to date."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Update T(22) SHA256SUMS" -- "$manifest"
+          git push origin HEAD:refs/heads/main
