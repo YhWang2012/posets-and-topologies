@@ -1,0 +1,17 @@
+/.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.trace
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+/rebuilt/
+/shapes.in
+/count_wheel
+/count_wheel.exe
+/W22.raw.tsv
